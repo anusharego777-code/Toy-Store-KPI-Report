@@ -1,4 +1,6 @@
+## Dashboard Preview
 
+![Toy-Store-KPI-Dashboard 1](Screenshot-2026-04-06-120337.png)
 
 ## Project Overview
 An interactive Power BI KPI dashboard tracking sales performance, 
